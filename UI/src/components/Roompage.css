@@ -1,0 +1,21 @@
+.player{
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    min-width: 100vw;
+    height: 100vh;
+    background-color: black;
+    place-content: center;
+}
+
+.textColor{
+    color: #e3d368;
+    margin-left: 1rem;
+}
+
+.spinnerDiv{
+    margin-top: 45vh;
+    height: 100vh;
+}

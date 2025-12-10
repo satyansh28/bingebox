@@ -1,0 +1,58 @@
+.header{
+    width: 100vw;
+    background: url('../assets/top.jpg');
+    height: 10vh;
+    max-height: 96px;
+    position:relative;
+    top: 0;
+    left: 0;
+    background-position: center;
+    background-size:cover;
+    border-bottom: 3px;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    border-color: #e3d368;
+    border-style:solid;
+    display: flex;
+}
+
+.myNavbar{
+    position: relative;
+    margin-top: 0.5rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.search-bar {
+    width: 60%;
+    min-width: fit-content;
+}
+
+.search-bar .input-group {
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 2px 2px 2px #e3d368 !important;
+;
+}
+
+.search-bar .form-control {
+    border: none;
+    padding-left: 20px;
+}
+
+.search-bar .btn {
+    border: none;
+    padding: 10px 20px;
+}
+
+.custom-btn{
+    color: #e3d368 !important;
+    border-color: #e3d368 !important;
+}
+
+.btn:hover{
+    background-color: #e3d368 !important;
+    color: black !important;
+    border-color: black !important;
+}
